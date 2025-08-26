@@ -1,0 +1,14 @@
+C:\Users\Adzikowski\Documents\Assignment1.net\bin\Debug\net9.0\Assignment1.net.exe
+C:\Users\Adzikowski\Documents\Assignment1.net\bin\Debug\net9.0\Assignment1.net.deps.json
+C:\Users\Adzikowski\Documents\Assignment1.net\bin\Debug\net9.0\Assignment1.net.runtimeconfig.json
+C:\Users\Adzikowski\Documents\Assignment1.net\bin\Debug\net9.0\Assignment1.net.dll
+C:\Users\Adzikowski\Documents\Assignment1.net\bin\Debug\net9.0\Assignment1.net.pdb
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.AssemblyInfoInputs.cache
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.AssemblyInfo.cs
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.csproj.CoreCompileInputs.cache
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.dll
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\refint\Assignment1.net.dll
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.pdb
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\Assignment1.net.genruntimeconfig.cache
+C:\Users\Adzikowski\Documents\Assignment1.net\obj\Debug\net9.0\ref\Assignment1.net.dll
